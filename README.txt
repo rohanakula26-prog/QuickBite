@@ -62,3 +62,4 @@ SCRUM-6: Implemented cart items, quantity updates, item removal, and subtotal ca
 SCRUM-7: Implemented simulated UPI payment with success and failure handling.
 SCRUM-8: Implemented simulated live delivery tracking with status updates and progress bar.
 SCRUM-9: Implemented restaurant dashboard to accept or reject customer orders.
+SCRUM-10: Implemented order confirmation with order ID, payment details, delivery address, and estimated delivery time.
