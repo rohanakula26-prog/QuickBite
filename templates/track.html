@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}<section class="panel"><p class="eyebrow">LIVE DELIVERY TRACKING DEMO</p><h1>Track order #{{ order.id }}</h1><p>Restaurant: {{ order.restaurant }}</p><div class="map-demo"><div class="map-road"></div><div class="pin restaurant-pin">🍴</div><div class="pin rider-pin" id="rider">🛵</div><div class="pin home-pin">🏠</div></div><h2 id="track-status">{{ order.status }}</h2><p id="track-message" class="muted">Checking demo delivery status...</p><div class="progress"><div id="progress-bar"></div></div><p class="notice">This is a simulated map and status display. Real GPS/map integration is not configured.</p><a class="button" href="{{ url_for('order_detail', order_id=order.id) }}">Back to order</a></section>
+<script>
+async function refreshTrack(){
+ const response = await fetch("{{ url_for('track_data', order_id=order.id) }}");
+ const data = await response.json();
+ if(!data.error){
+  document.getElementById("track-status").textContent = data.status;
+  document.getElementById("track-message").textContent = data.message;
+  document.getElementById("progress-bar").style.width = ((data.progress+1)/5*100)+"%";
+  document.getElementById("rider").style.left = (18 + data.progress*15)+"%";
+ }
+}
+refreshTrack(); setInterval(refreshTrack, 5000);
+</script>{% endblock %}
