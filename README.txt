@@ -59,3 +59,4 @@ The file quickbite.db is created automatically in the project folder when the ap
 To reset demo data, stop the server and delete quickbite.db. It will be recreated on next run.
 SCRUM-5: Implemented restaurant search by restaurant name, cuisine, and dish.
 SCRUM-6: Implemented cart items, quantity updates, item removal, and subtotal calculation.
+SCRUM-7: Implemented simulated UPI payment with success and failure handling.
