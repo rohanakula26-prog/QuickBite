@@ -64,3 +64,4 @@ SCRUM-8: Implemented simulated live delivery tracking with status updates and pr
 SCRUM-9: Implemented restaurant dashboard to accept or reject customer orders.
 SCRUM-10: Implemented order confirmation with order ID, payment details, delivery address, and estimated delivery time.
 SCRUM-11: Implemented customer feedback and ratings with a rating selection and comment form.
+SCRUM-14: Implemented coupon codes WELCOME10 and QUICK20 for 10% and 20% discounts.
