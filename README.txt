@@ -60,3 +60,4 @@ To reset demo data, stop the server and delete quickbite.db. It will be recreate
 SCRUM-5: Implemented restaurant search by restaurant name, cuisine, and dish.
 SCRUM-6: Implemented cart items, quantity updates, item removal, and subtotal calculation.
 SCRUM-7: Implemented simulated UPI payment with success and failure handling.
+SCRUM-8: Implemented simulated live delivery tracking with status updates and progress bar.
